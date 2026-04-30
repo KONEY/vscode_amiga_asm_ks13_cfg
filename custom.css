@@ -2,17 +2,26 @@
 	font-family: Tahoma !important; 
 	font-weight:bold;
 }
+.mtkb,.mtk1{	
+	/*color: white;*/
+	font-weight: unset;
+}
 .mtk1.mtkb{	
 	/* Labels */
 	background-color: black;
-	color: white;
+	color: #F80;
 }
 .mtk20.mtkb{
+	color: white;
 	background-color: #F80;
 }
-.mtk22{
-	/* instr. size */
+.mtk21{
+	/* op-code */
 	color: white;
+}
+.mtk22,.mtk1{
+	/* instr. size */
+	color: #F80;
 }
 .mtk22:before {
 	content: ".";
