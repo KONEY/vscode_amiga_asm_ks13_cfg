@@ -35,7 +35,8 @@
 				"scope": [
 					"source.asm.m68k",
 					"string.quoted.double.m68k",
-					"string.quoted.single.m68k"
+					"string.quoted.single.m68k",
+					"string.other.path.m68k"
 				],
 				"settings": {
 					"foreground": "#FFF"
@@ -45,6 +46,8 @@
 				"scope": [
 					"comment.line.semicolon",
 					"comment.block.asterisk",
+					"comment.block.documentation",
+					"comment.line.asterisk.m68k",
 					"meta.macro.m68k",
 					"meta.macro.end.m68k"
 				],
@@ -56,6 +59,7 @@
 				"scope": [
 					"keyword.control.condition.m68k",
 					"keyword.control.other.m68k",
+					"keyword.control.macro.m68k",
 				],
 				"settings": {
 					"foreground": "#000",
@@ -65,16 +69,10 @@
 			{
 				"scope": [
 					"keyword.other.opcode.cpu.m68k",
+					"keyword.other.opcode.cpu.b.m68k",
 					"constant.numeric.hex.m68k",
 					"constant.numeric.decimal.m68k",
-					"variable.language.m68k",
-					"keyword.other.opcode.cpu.b.m68k",
-					"keyword.other.opcode.cpu.bl.m68k",
-					"keyword.other.opcode.cpu.l.m68k",
-					"keyword.other.opcode.cpu.wl.m68k",
-					"keyword.other.opcode.cpu.w.m68k",
-					"keyword.other.opcode.cpu.bwl.m68k",
-					"keyword.other.opcode.mem.m68k",
+					"constant.numeric.octal.m68k",
 				],
 				"settings": {
 					"foreground": "#F80",
@@ -85,7 +83,30 @@
 				"scope": [
 					"meta.equate.m68k",
 					"keyword.branching.opcode.m68k",
-					"keyword.other.opcode.cpu.bwls.m68k"
+					"keyword.other.opcode.cpu.bwls.m68k",
+					"keyword.other.opcode.cpu.bl.m68k",
+					"keyword.other.opcode.cpu.l.m68k",
+					"keyword.other.opcode.cpu.wl.m68k",
+					"keyword.other.opcode.cpu.w.m68k",
+					"keyword.other.opcode.cpu.bwl.m68k",
+					"keyword.other.opcode.cpu.bw.m68k",
+					"keyword.other.opcode.cpu.ld.m68k",
+					"keyword.other.opcode.cpu.ldx.m68k",
+					"keyword.other.opcode.cpu.bwld.m68k",
+					"keyword.other.opcode.cpu.bwlsdxp.m68k",
+					"keyword.other.opcode.fpu",
+					"keyword.other.opcode.mem.m68k",
+					"keyword.control.directive.data.m68k",
+					"keyword.control.directive.data.pc.m68k",
+					"keyword.control.directive.storage.m68k",
+					"storage.type.section.m68k",
+					"keyword.operator.assignment.m68k",
+					"keyword.operator.immediate.m68k",
+					"keyword.operator.arithmetic.m68k",
+					"variable.other.m68k",
+					"variable.parameter.macro.m68k",
+					"variable.language.builtin.m68k",
+					"variable.language.pc.m68k"
 				],
 				"settings": {
 					"foreground": "#FFF"
@@ -100,7 +121,8 @@
 			},
 			{
 				"scope": [
-					"opcode.size.m68k"
+					"opcode.size.m68k",
+					"support.type.size.m68k"
 				],
 				"settings": {
 					"foreground": "#FF00FF",
@@ -119,7 +141,8 @@
 			},
 			{
 				"scope": [
-					"meta.label.global.m68k"
+					"meta.label.global.m68k",
+					"entity.name.label.m68k"
 				],
 				"settings": {
 					"foreground": "#FFF",
@@ -131,7 +154,7 @@
 					"keyword.control.section.m68k",
 					"keyword.control.import.m68k",
 					"variable.other.macro.m68k",
-					"keyword.operator.assignment.m68k"
+					"entity.name.function.macro.m68k"
 				],
 				"settings": {
 					"foreground": "#F80",
@@ -140,7 +163,8 @@
 			},
 			{
 				"scope": [
-					"data.register.language.m68k"
+					"data.register.language.m68k",
+					"variable.language.m68k"
 				],
 				"settings": {
 					"foreground": "#00FF80"
@@ -153,6 +177,24 @@
 				"settings": {
 					"foreground": "#F00F80",
 					"fontStyle": "bold"
+				}
+			},
+			{
+				"scope": [
+					"meta.macro.m68k keyword.control.macro.m68k"
+				],
+				"settings": {
+					"foreground": "#000",
+					"fontStyle": ""
+				}
+			},
+			{
+				"scope": [
+					"meta.instruction.m68k entity.name.function.macro.m68k"
+				],
+				"settings": {
+					"foreground": "#FFF",
+					"fontStyle": ""
 				}
 			}
 		]

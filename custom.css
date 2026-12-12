@@ -2,54 +2,57 @@
 	font-family: Tahoma !important; 
 	font-weight:bold;
 }
-.mtkb,.mtk1{	
+/*
+	Editor rules are prefixed with [data-mode-id="m68k"] (set by VS Code on every editor showing an m68k file).
+	Since Custom CSS 7.5.1 this file is injected in <head>, before VS Code's own ".mtkN { color }" rules,
+	so a plain ".mtkN" rule here loses the tie: the prefix makes these rules win again (asm editors only).
+	Op-codes are white and RTS/JSR/numbers orange (.mtk21) straight from settings.json.
+*/
+[data-mode-id="m68k"] .mtkb,[data-mode-id="m68k"] .mtk1{
 	/*color: white;*/
 	font-weight: unset;
 }
-.mtk1.mtkb{	
+[data-mode-id="m68k"] .mtk1.mtkb{
 	/* Labels */
 	background-color: black;
 	color: #F80;
 }
-.mtk20.mtkb{
+[data-mode-id="m68k"] .mtk20.mtkb{
+	/* IF/ENDC, EVEN, CNOP, XDEF, MACRO/ENDM... */
 	color: white;
 	background-color: #F80;
 }
-.mtk21{
-	/* op-code */
-	color: white;
-}
-.mtk22,.mtk1{
+[data-mode-id="m68k"] .mtk22{
 	/* instr. size */
 	color: #F80;
 }
-.mtk22:before {
+[data-mode-id="m68k"] .mtk22:before {
 	content: ".";
 	color: black;
 	position: absolute;
 }
-.mtk23{
-	/* D0-D7 */
+[data-mode-id="m68k"] .mtk23{
+	/* D0-D7 (and A0-A7, SP, PC, SR... with the Amiga Assembly 1.9+ grammar) */
 	background-color: black;
 	color: #F80;
 	text-transform: uppercase;
 }
-/*.mtk23:before{
+/*[data-mode-id="m68k"] .mtk23:before{
 	content: "__";
 	color: black;
 	position: absolute;
 }*/
-.mtk24{
-	/* A0-A7 */
+[data-mode-id="m68k"] .mtk24{
+	/* A0-A7 (only with the repo's own grammar) */
 	background-color: black;
 	color: #F80;
 	text-transform: uppercase;
 }
-/*.mtk24:before{
+/*[data-mode-id="m68k"] .mtk24:before{
 	content: "__";
 	color: black;
 	position: absolute;
 }*/
-.mtk1.bracket-highlighting-1{	color: #F80;	}
-.mtk1.bracket-highlighting-0{	color: white;	}
-.mtk1.bracket-highlighting-2{	color: black;	}
+[data-mode-id="m68k"] .mtk1.bracket-highlighting-1{	color: #F80;	}
+[data-mode-id="m68k"] .mtk1.bracket-highlighting-0{	color: white;	}
+[data-mode-id="m68k"] .mtk1.bracket-highlighting-2{	color: black;	}
