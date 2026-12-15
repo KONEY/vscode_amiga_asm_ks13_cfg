@@ -19,7 +19,7 @@ NOTES:
 - Custom CSS and JS Loader 7.5.1 loads custom.css before VScode's own token colors, so plain ".mtkN" rules don't win anymore. Rules now start with [data-mode-id="m68k"], which also limits them to asm files.
 - The ".mtkN" numbers depend on the color theme: keep "Default High Contrast" as in settings.json.
 - The new grammar has a single scope for all registers, so Data and Address registers (and SP, PC, SR...) share the same style.
-- Previews are from the first version: registers are now in a black box instead of underlined. The underline is still in custom.css, commented out.
+- Previews are from the first version: registers now have black text in an orange box instead of being underlined. The underline is still in custom.css, commented out.
 
 PREVIEWS:
 

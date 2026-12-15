@@ -33,8 +33,8 @@
 }
 [data-mode-id="m68k"] .mtk23{
 	/* D0-D7 (and A0-A7, SP, PC, SR... with the Amiga Assembly 1.9+ grammar) */
-	background-color: black;
-	color: #F80;
+	background-color: #F80;
+	color: black;
 	text-transform: uppercase;
 }
 /*[data-mode-id="m68k"] .mtk23:before{
@@ -44,8 +44,8 @@
 }*/
 [data-mode-id="m68k"] .mtk24{
 	/* A0-A7 (only with the repo's own grammar) */
-	background-color: black;
-	color: #F80;
+	background-color: #F80;
+	color: black;
 	text-transform: uppercase;
 }
 /*[data-mode-id="m68k"] .mtk24:before{
